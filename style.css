@@ -1,0 +1,517 @@
+
+/* =================================
+   MANGALAMBIKA SS WORKS
+   PREMIUM INDUSTRIAL WEBSITE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f5f6;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: #15191d;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #d9a441;
+    letter-spacing: 1px;
+}
+
+.logo small {
+    display: block;
+    color: #bbb;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e8ad43;
+}
+
+.nav-btn {
+    background: #d9a441;
+    color: #15191d;
+    padding: 10px 17px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+    linear-gradient(rgba(10,15,20,.78),
+                    rgba(10,15,20,.78)),
+    url("https://images.unsplash.com/photo-1556911220-e15b29be8c8f")
+    center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #e8ad43;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #e8ad43;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #ddd;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #d9a441;
+    color: #15191d;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: .3s;
+    border: 1px solid #d9a441;
+}
+
+.btn:hover {
+    background: white;
+    border-color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    margin-left: 10px;
+    border-color: white;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    color: #17212b;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.section-title span {
+    color: #d09b38;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.about-content p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background: #e9ecef;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.highlight {
+    padding: 20px;
+}
+
+.highlight h3 {
+    color: #17212b;
+    margin-bottom: 5px;
+}
+
+.highlight p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* PRODUCTS SECTION */
+
+.products-section {
+    background: #f4f5f6;
+}
+
+.products {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+/* PRODUCT IMAGES */
+
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    background: #ddd;
+}
+
+/* PRODUCT DETAILS */
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    color: #17212b;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.product-link {
+    color: #b17c1f;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.product-link:hover {
+    color: #17212b;
+}
+
+/* FABRICATION SECTION */
+
+.fabrication {
+    background: #151d25;
+    color: white;
+}
+
+.fabrication .section-title h2 {
+    color: white;
+}
+
+.fabrication .section-title p {
+    color: #bbb;
+}
+
+.fabrication-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.fabrication-box {
+    background: #24313c;
+    padding: 30px 22px;
+    border-radius: 7px;
+    border-bottom: 3px solid #d9a441;
+    transition: .3s;
+}
+
+.fabrication-box:hover {
+    transform: translateY(-5px);
+}
+
+.fabrication-box h3 {
+    color: #e8ad43;
+    margin-bottom: 12px;
+}
+
+.fabrication-box p {
+    color: #ddd;
+    font-size: 14px;
+}
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background: white;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.why-item {
+    padding: 25px;
+    background: #f4f5f6;
+    border-radius: 7px;
+    text-align: center;
+    transition: .3s;
+}
+
+.why-item:hover {
+    transform: translateY(-5px);
+}
+
+.why-item h3 {
+    color: #17212b;
+    margin-bottom: 10px;
+}
+
+.why-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ENQUIRY BANNER */
+
+.enquiry-banner {
+    background:
+    linear-gradient(rgba(0,0,0,.82),
+                    rgba(0,0,0,.82)),
+    url("https://images.unsplash.com/photo-1556912167-f556f1f39fdf")
+    center/cover;
+    color: white;
+    text-align: center;
+}
+
+.enquiry-banner h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.enquiry-banner p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background: #f4f5f6;
+}
+
+.contact-container {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-box {
+    background: white;
+    padding: 25px;
+    border-radius: 7px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.contact-box h3 {
+    color: #b17c1f;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: #555;
+    word-break: break-word;
+}
+
+.contact-box a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #10171e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer span {
+    color: #e8ad43;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    background: #25d366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,.25);
+    z-index: 100;
+}
+
+/* TABLET AND MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .highlights {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width: 400px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
